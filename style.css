@@ -1,0 +1,44 @@
+#weather-display {
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+header{
+    text-align: center;
+}
+
+#weather-display #location-name{
+    margin: 0px;
+    align-self: center;
+    text-decoration: underline;
+    padding-bottom: 10px;
+}
+
+#weather-display #temperature{
+    margin: 0px;
+    align-self: center;
+    
+    padding-bottom: 10px;
+}
+
+#weather-display img{
+    width: 80px;
+    height: 80px;
+}
+
+#location-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+input {
+    width: 180px;
+    height: 30px;
+}
